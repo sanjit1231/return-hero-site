@@ -1,0 +1,49 @@
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff; --band: #f4f5f3; --ink: #111111; --sub: #555555; --line: #d9dbd7; --green: #1e6b2e;
+  --serif: Georgia, "Times New Roman", serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #000000; --band: #141414; --ink: #f5f5f5; --sub: #a3a3a3; --line: #2a2a2a; --green: #5cb86a; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+a { color: var(--green); text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 3px; }
+h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.15; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(38px, 6vw, 60px); }
+h2 { font-size: clamp(26px, 3.4vw, 34px); }
+h3 { font-size: 18px; margin: 0; }
+p, ul { margin: 0; }
+header .wrap, footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+header { border-bottom: 1px solid var(--line); }
+header a, footer .wrap > a { display: inline-flex; align-items: center; min-height: 56px; }
+.name { font-family: var(--serif); font-size: 21px; color: var(--ink); text-decoration: none; }
+footer { border-top: 1px solid var(--line); color: var(--sub); font-size: 15px; padding: 12px 0; }
+
+/* Homepage */
+.split { display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px; align-items: center; padding-top: 64px; padding-bottom: 64px; }
+.top { align-items: start; }
+.words { display: grid; gap: 20px; max-width: 34em; }
+.lead { font-size: 20px; line-height: 1.5; }
+.sub { color: var(--sub); }
+.band { background: var(--band); }
+.phone { display: block; width: min(300px, 100%); height: auto; margin: 0 auto; border-radius: 36px; border: 1px solid var(--line); box-shadow: 0 18px 50px rgb(0 0 0 / .14); }
+.facts { display: grid; gap: 18px; }
+.facts p { color: var(--sub); }
+
+/* Privacy policy */
+.policy { max-width: 720px; padding-top: 56px; padding-bottom: 72px; }
+.policy h2 { font-size: 27px; margin: 48px 0 12px; }
+.policy h3 { margin: 26px 0 6px; }
+.policy p, .policy ul { margin: 0 0 14px; }
+.policy ul { padding-left: 22px; }
+.policy li { margin-bottom: 7px; }
+.short { background: var(--band); border-radius: 14px; padding: 22px 24px 10px; margin-top: 28px; }
+.short h2 { margin-top: 0; font-size: 22px; }
+
+@media (max-width: 760px) {
+  .split { grid-template-columns: 1fr; gap: 40px; padding-top: 44px; padding-bottom: 48px; }
+}
